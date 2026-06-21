@@ -13,7 +13,7 @@ body{
     min-height: 100vh; /*altura mínima igual à tela */
 
     /* imagem de fundo */
-    background: url("/inicialimg.png") center center/cover no-repeat;
+    background: url("inicialImg.png") center center/cover no-repeat;
 
     /* centraliza o conteúdo na tela */
     display: flex;
