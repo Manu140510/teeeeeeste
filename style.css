@@ -1,0 +1,165 @@
+/* Importa fontes do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap');
+
+/* Remove margens e espaçamentos padrão de todos os elementos */
+*{
+    margin: 0; /*remove margem padrão */
+    padding: 0; /*remove padding padrão */
+    box-sizing: border-box; /* inclui borda e padding no tamanho */
+}
+
+/*Configuração geral da página */
+body{
+    min-height: 100vh; /*altura mínima igual à tela */
+
+    /* imagem de fundo */
+    background: url("inicialimg.png") center center/cover no-repeat;
+
+    /* centraliza o conteúdo na tela */
+    display: flex;
+    justify-content: center; /*centraliza horizontalmente */
+    align-items: center; /*centraliza verticalmente */
+
+    /* fonte padrão */
+    font-family: 'Montserrat', sans-serif;
+
+    padding: 20px; /* espaço interno nas bordas */
+}
+
+/* Caixa principal (painel) */
+.painel{
+    width: 100%; /* ocupa toda largura disponível */
+    max-width: 500px; /* limite máximo de largura */
+    min-height: 80vh; /* altura mínima relativa à tela */
+
+    /*efeito de vidro (glassmorphism) */
+    background: rgba(255,255,255,0.15); /*fundo transparente */
+    backdrop-filter: blur(8px); /*desfoque do fundo */
+    -webkit-backdrop-filter: blur(8px); /*suporte Safari */
+
+    border-radius: 15px; /* bordas arredondadas */
+    border: 1px solid rgba(255,255,255,0.2); /* borda leve transparente */
+
+    display: flex; /* ativa flexbox */
+    flex-direction: column; /* organiza em coluna */
+    justify-content: space-between; /* distribui espaço entre elementos */
+
+    padding: 30px 20px; /* espaço interno */
+    text-align: center; /* centraliza textos */
+}
+
+/* Espaço acima do header */
+header{
+    margin-top: 20px; /* empurra o header para baixo */
+}
+
+/* Texto pequeno "Acesso Digital" */
+.acesso-digital{
+    font-size: 0.9rem; /* tamanho da fonte */
+    color: #000000; /* cor preta */
+}
+
+/* Título principal */
+.titulo{
+    font-family: 'Playfair Display', serif; /* fonte estilizada */
+    font-size: clamp(2rem, 5vw, 3rem); /* tamanho responsivo */
+    font-weight: 700; /* negrito forte */
+    letter-spacing: 1px; /* espaçamento entre letras */
+    margin: 5px 0; /* margem em cima e embaixo */
+    color: #000; /* cor preta */
+}
+
+/* Linha decorativa A */
+.linhaA{
+    width: 70%; /* largura da linha */
+    margin: 15px auto; /* centraliza horizontalmente */
+    border: none; /* remove borda padrão */
+    border-top: 1px solid #000; /* cria linha fina */
+}
+
+/* Subtítulo */
+.subtitulo{
+    font-size: 0.9rem; /* tamanho pequeno */
+    color: #000000; /* cor preta */
+}
+
+/* Área dos botões */
+main{
+    display: flex; /*flexbox */
+    flex-direction: column; /*empilha verticalmente */
+    gap: 15px; /* espaço entre botões */
+    align-items: center; /* centraliza horizontalmente */
+}
+
+/* Botões */
+.button{
+    width: 220px; /* largura fixa */
+    max-width: 100%; /* não ultrapassa o container */
+    padding: 12px; /* espaço interno */
+
+    border: none; /* sem borda */
+    border-radius: 30px; /* botão arredondado */
+
+    background: #f9a826; /* cor de fundo */
+    color: #000; /* cor do texto */
+
+    font-family: 'Montserrat', sans-serif; /* fonte */
+    font-size: 1rem; /* tamanho da fonte */
+    font-weight: 500; /* espessura média */
+
+    cursor: pointer; /* cursor de clique */
+    transition: 0.3s; /* animação suave */
+}
+
+/* Efeito ao passar o mouse */
+.button:hover{
+    transform: scale(1.05); /* aumenta levemente o botão */
+}
+
+/* Rodapé */
+footer{
+    font-size: 0.8rem; /* texto pequeno */
+    color: #000000; /* cor preta */
+    line-height: 1.5; /* espaçamento entre linhas */
+}
+
+/* Linha decorativa B */
+.linhaB{
+    width: 25%; /* menor que a outra linha */
+    margin: 15px auto; /* centralizada */
+    border: none; /* sem borda padrão */
+    border-top: 1px solid #000; /* linha fina */
+}
+
+/* Responsivo para celulares */
+@media (max-width: 480px){
+
+    .painel{
+        min-height: 90vh; /* aumenta altura em telas pequenas */
+        padding: 20px 15px; /* menos espaço interno */
+    }
+
+    .titulo{
+        font-size: 2rem; /* reduz tamanho do título */
+    }
+
+    .button{
+        width: 180px; /* botões menores */
+    }
+
+    footer{
+        font-size: 0.75rem; /* texto menor no rodapé */
+    }
+}
+
+/* Responsivo para tablets e telas maiores */
+@media (min-width: 768px){
+
+    .painel{
+        max-width: 550px; /* painel um pouco maior */
+    }
+
+    .button{
+        width: 250px; /* botões maiores */
+    }
+}
